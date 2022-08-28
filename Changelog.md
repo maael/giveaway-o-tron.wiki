@@ -17,7 +17,7 @@
   - If enabled, sends winner message/alert on drawing giveaway, otherwise it won't, and you need to manually announce them
   - The purpose of this is to allow filtering out winners before viewers see them, in the case of spammers/bots etc
 
-https://user-images.githubusercontent.com/5610674/187094204-64b5b0d1-a233-4452-a825-e39bbe6864c6.mp4
+🎥[Watch Video](https://user-images.githubusercontent.com/5610674/187094204-64b5b0d1-a233-4452-a825-e39bbe6864c6.mp4)
 
 ### Fixes
 - Fix instant giveaway Twitch chat messages showing usernames incorrectly
@@ -38,7 +38,7 @@ https://user-images.githubusercontent.com/5610674/187094204-64b5b0d1-a233-4452-a
 
 ![Discord_D3u6XLUD8J](https://user-images.githubusercontent.com/5610674/187094478-c2fb511d-a0a1-4519-9c8d-e2700a0b7f15.png)
 
-https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a5ec-9afb8547de9d.mp4
+🎥[Watch Video](https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a5ec-9afb8547de9d.mp4)
 
 ## v1.23.0
 ### Fixes
