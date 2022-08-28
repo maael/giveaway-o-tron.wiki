@@ -84,6 +84,11 @@ https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a
   - Alert that shows chat command while timer is active, and that the giveaway is over while the timer is ended and not cancelled
   - Has Guild Wars 2 and Custom themes
 
+![obs64_jXumni2DH5](https://user-images.githubusercontent.com/5610674/187094554-37fa9398-75eb-4044-b063-fc44fc0fab2d.png)
+![obs64_DhHMrUFQHq](https://user-images.githubusercontent.com/5610674/187094555-ae4b1e47-a1b6-41f8-862d-9aadd403d6f5.png)
+![obs64_p4KttRziLn](https://user-images.githubusercontent.com/5610674/187094558-e36334a0-c295-458d-86ac-e8014198fbe7.png)
+![obs64_U7jVaLes6z](https://user-images.githubusercontent.com/5610674/187094583-f33b80b4-38cf-4a19-98cd-d4ddb844f3f0.png)
+
 ## v2.5.0
 ### New Features
 
