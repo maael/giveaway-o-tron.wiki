@@ -36,6 +36,8 @@ https://user-images.githubusercontent.com/5610674/187094204-64b5b0d1-a233-4452-a
 - Add basic discord settings, see video for demo
   - Expand discord settings with mentions, and messages for giveaway timer start/end/cancel
 
+![Discord_D3u6XLUD8J](https://user-images.githubusercontent.com/5610674/187094478-c2fb511d-a0a1-4519-9c8d-e2700a0b7f15.png)
+
 https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a5ec-9afb8547de9d.mp4
 
 ## v1.23.0
