@@ -97,3 +97,4 @@ https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a
 
 - Better follower/subscriber information stats page
   - Now you can open the Twitch information at the bottom of the main page, to view graphs over time of your follower/sub counts
+- Reduced wait time between collections to 3 minutes from 5 minutes
