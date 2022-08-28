@@ -3,6 +3,8 @@
 ## v1.19.0
 ### New Features
 - Improved setup page styling
+- Improved first time setup / follower/sub collection stats
+  - They now live as progress bars and icons at the bottom of the page window, rather than toast notifications
 - Add link to faq at https://giveaway-o-tron.mael.tech/guide#faq
 
 ## v1.20.0
@@ -12,6 +14,8 @@
   - If enabled, sends winner message/alert on drawing giveaway, otherwise it won't, and you need to manually announce them
   - The purpose of this is to allow filtering out winners before viewers see them, in the case of spammers/bots etc
 
+https://user-images.githubusercontent.com/5610674/187094204-64b5b0d1-a233-4452-a825-e39bbe6864c6.mp4
+
 ### Fixes
 - Fix instant giveaway Twitch chat messages showing usernames incorrectly
 
@@ -19,15 +23,14 @@
 ### Fixes
 - Fix manual announcement not sending messages
 
-## v1.21.0
+## v1.21.0 - v1.22.0
 ### New Features
 - Add optional timer bell
   - Plays a chime sound when timer ends, controlled by the bell icon on the timer control
-- Add basic discord settings, see video play for demo
+- Add basic discord settings, see video for demo
+  - Expand discord settings with mentions, and messages for giveaway timer start/end/cancel
 
-## v1.22.0
-## New Features
-- Expand discord settings with mentions, and messages for giveaway timer start/end/cancel
+https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a5ec-9afb8547de9d.mp4
 
 ## v1.23.0
 ### Fixes
