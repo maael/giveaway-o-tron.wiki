@@ -2,6 +2,9 @@
 
 ## v1.19.0
 ### New Features
+
+![neutralino-win_x64_pa2boqXF1x](https://user-images.githubusercontent.com/5610674/187094349-c47f8bfa-1d3c-4cda-b25d-15966ae4d763.png)
+
 - Improved setup page styling
 - Improved first time setup / follower/sub collection stats
   - They now live as progress bars and icons at the bottom of the page window, rather than toast notifications
@@ -25,6 +28,9 @@ https://user-images.githubusercontent.com/5610674/187094204-64b5b0d1-a233-4452-a
 
 ## v1.21.0 - v1.22.0
 ### New Features
+
+![neutralino-win_x64_jkO6PnsL59](https://user-images.githubusercontent.com/5610674/187094355-fe7d32d2-bfb9-429f-a6ba-72cd80af3ed2.png)
+
 - Add optional timer bell
   - Plays a chime sound when timer ends, controlled by the bell icon on the timer control
 - Add basic discord settings, see video for demo
@@ -42,6 +48,9 @@ https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a
 
 ## v1.25.0
 ### New Features
+
+![neutralino-win_x64_UHNaQx0QhD](https://user-images.githubusercontent.com/5610674/187094368-26d9b51e-a9b4-4040-98d2-a910d5ea2b74.png)
+
 - Add stats on Past Giveaways page
   - Includes counts of users, subs, followers, entries
 - Allow limiting discord messages to when the timer giveaway is above a threshold
@@ -55,11 +64,17 @@ https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a
 
 ## v1.26.0 - v2.0.7
 ### New Features
+
+![neutralino-win_x64_cBCen1oQ2i](https://user-images.githubusercontent.com/5610674/187094375-e40798dd-f9f1-4149-ab65-23af83c822c1.png)
+
 - Upgraded underlying tooling, to enable auto updating
   - **Downside:** The impact of this is now Windows SmartScan picks us up - saying it doesn't recognise the app, that needs to be clicked past
 
 ## v2.1.0 - v2.4.0
 ### New Features
+
+![neutralino-win_x64_IXKLfgZG2r](https://user-images.githubusercontent.com/5610674/187094382-1ae41f1a-c24a-45d0-8cf7-5c3ff708d264.png)
+
 - Move OBS alert settings to their own page
   - Added the ability to have custom alert themes with a custom image
   - Added alert previews
@@ -69,5 +84,8 @@ https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a
 
 ## v2.5.0
 ### New Features
+
+![neutralino-win_x64_1UJW9xbu12](https://user-images.githubusercontent.com/5610674/187094385-7f0aaee8-1ed9-4986-9f3e-243ae8b6714a.png)
+
 - Better follower/subscriber information stats page
   - Now you can open the Twitch information at the bottom of the main page, to view graphs over time of your follower/sub counts
