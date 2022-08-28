@@ -81,6 +81,7 @@ https://user-images.githubusercontent.com/5610674/187094180-8a8ce859-e977-436c-a
   - Added the ability to have custom alert themes with a custom image
   - Added alert previews
 - Add timer based giveaway status alerts
+  - These have their own page, and so need a separate browser source to the winner alerts, which you can find a button to copy on the new OBS page
   - Alert that shows chat command while timer is active, and that the giveaway is over while the timer is ended and not cancelled
   - Has Guild Wars 2 and Custom themes
 
